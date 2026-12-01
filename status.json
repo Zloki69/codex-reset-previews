@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T04:56:54.782Z",
+  "updatedAt": "2026-12-01T23:25:34.154Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T04:56:54.778Z",
-    "lastSuccessAt": "2026-12-01T04:56:54.778Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-01T23:25:33.111Z",
+    "lastSuccessAt": "2026-12-01T23:25:33.111Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "text": "Banked reset is online",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "postCreatedAt": "2026-11-26T07:26:16.000Z"
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "postCreatedAt": "2026-12-01T06:24:19.000Z"
   },
   "latest": {
     "reset": {
-      "version": "81aa0416a461f3aedd751e42cca996b60e3af36c5e8c7e391f5ef7d01ce6ef61",
-      "id": "2115273064481218829",
-      "text": "Day 23/ Much requested iCloud Main &amp; Calendar plugins. Just kidding, today is a reset. Still much requested though!",
-      "url": "https://x.com/thsottiaux/status/2115273064481218829",
-      "postCreatedAt": "2026-10-28T02:42:53.000Z",
-      "detectedAt": "2026-10-28T05:29:11.062Z",
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T23:25:33.111Z",
       "events": [
         {
           "type": "reset",
-          "status": "scheduled",
-          "evidence": "Just kidding, today is a reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
           "time": {
-            "kind": "date",
-            "start": "2026-10-27T07:00:00.000Z",
-            "end": "2026-10-28T07:00:00.000Z",
-            "evidence": "today",
-            "note": "按配置假设原文时区为 America/Los_Angeles"
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -69,6 +69,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T23:25:33.111Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "pushplus"
+      ],
+      "origin": "live"
+    },
     {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
