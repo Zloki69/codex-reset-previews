@@ -3,16 +3,15 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2127649979397525698",
-  "lastCheckedAt": "2026-12-01T23:25:33.111Z",
-  "lastSuccessAt": "2026-12-01T23:25:33.111Z",
-  "lastRunStatus": "checked-9-posts",
-  "postsScanned": 260,
+  "sinceId": "2128186557094097294",
+  "lastCheckedAt": "2026-12-02T18:22:01.889Z",
+  "lastSuccessAt": "2026-12-02T18:22:01.889Z",
+  "lastRunStatus": "checked-8-posts",
+  "postsScanned": 268,
   "matches": [
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
-      "canonicalId": "2127647342405054646",
       "text": "Global reset tomorrow around 4pm PST. We're so back",
       "createdAt": "2026-12-01T06:13:50.000Z",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
@@ -32,6 +31,7 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-01T23:25:34.148Z",
       "channels": [
         "pushplus",
         "github-actions"
@@ -41,8 +41,7 @@
           "status": "accepted",
           "id": "324906d08ff642fe9f5e6de9531b3c9a"
         }
-      },
-      "notifiedAt": "2026-12-01T23:25:34.148Z"
+      }
     },
     {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
@@ -388,14 +387,22 @@
     "2127647342405054646": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
     "2127649228642279840": "c3518bee8020c5155fca23e6ec12099465ae9462625b27436774a0f6461c4476",
     "2127649353124954552": "64fc24d2858875e22ce1542bc2238cccb48dc121271960ff321276724c9a1af0",
-    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e"
+    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e",
+    "2127979299307430090": "35cc6b831e2c5b386ec06c4d6c3ef5772f0f2c3d6cb5bc1da2ffb9e4c86caf29",
+    "2127981425240797284": "d31d21a3a1678fcab3eeb74f66015889801e14e175417b0cc438801af511961a",
+    "2127987172976529572": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+    "2127989535388917983": "b074d51caf823d8fd13074f019bf31f84d26d390471349eca89982d2e808fe9a",
+    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d",
+    "2128179727626359204": "1433fc1195f75b71729fc9d9d610805a5c648b20a24f580541401f9b6d28232f",
+    "2128180097371021400": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+    "2128186557094097294": "1340c0452aaa93a414aeb7b3090e445b4a86dfb0d68f79afe647a5f79cfe511a"
   },
   "latestObservedPost": {
-    "id": "2127649979397525698",
-    "canonicalId": "2127649979397525698",
-    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-    "createdAt": "2026-12-01T06:24:19.000Z",
-    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "id": "2128186557094097294",
+    "canonicalId": "2128186557094097294",
+    "text": "@rezoundous 👀",
+    "createdAt": "2026-12-02T17:56:29.000Z",
+    "url": "https://x.com/thsottiaux/status/2128186557094097294",
     "media": []
   },
   "eventParserVersion": 6,
