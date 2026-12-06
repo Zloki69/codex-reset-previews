@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:24:47.129Z",
+  "updatedAt": "2026-12-06T16:29:29.599Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-06T07:24:47.125Z",
-    "lastSuccessAt": "2026-12-06T07:24:47.125Z",
-    "lastRunStatus": "checked-3-posts"
+    "lastCheckedAt": "2026-12-06T16:29:29.596Z",
+    "lastSuccessAt": "2026-12-06T16:29:29.596Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2129475413533655211",
-    "text": "@aymanemsi What would you like the custom voice to be?",
-    "url": "https://x.com/thsottiaux/status/2129475413533655211",
-    "postCreatedAt": "2026-12-06T07:17:56.000Z"
+    "id": "2129481549313970616",
+    "text": "@mark_k @OpenAI Hi",
+    "url": "https://x.com/thsottiaux/status/2129481549313970616",
+    "postCreatedAt": "2026-12-06T07:42:19.000Z"
   },
   "latest": {
     "reset": {
