@@ -3,12 +3,54 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131157105940038072",
-  "lastCheckedAt": "2026-12-11T09:28:19.814Z",
-  "lastSuccessAt": "2026-12-11T09:28:19.814Z",
-  "lastRunStatus": "checked-2-posts",
-  "postsScanned": 286,
+  "sinceId": "2131577990144569588",
+  "lastCheckedAt": "2026-12-12T02:43:01.440Z",
+  "lastSuccessAt": "2026-12-12T02:43:01.440Z",
+  "lastRunStatus": "checked-17-posts",
+  "postsScanned": 303,
   "matches": [
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "canonicalId": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "createdAt": "2026-12-11T21:00:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "media": [
+        {
+          "mediaKey": "2131493575963914240",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
+          "altText": null
+        }
+      ],
+      "detectedAt": "2026-12-12T02:43:01.439Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "pushplus",
+        "github-actions"
+      ],
+      "notificationReceipts": {
+        "pushplus:3ddfbbab5f3e52515309eb81": {
+          "status": "accepted",
+          "id": "9e2ece0b43d74688a5123c8c7fff3f43"
+        }
+      },
+      "notifiedAt": "2026-12-12T02:43:02.909Z"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -437,19 +479,37 @@
     "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852",
     "2130890565025968208": "65411b9443626225e7b92b1a46d47958118a0e4d5e55a4fcb1f29711150279ab",
     "2131156698006159392": "e19be2ec82b9928a4f94bd7a6de0628cd161734f30ca6473ce94fede6137cdc5",
-    "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24"
+    "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24",
+    "2131466277340475622": "9bb025b575711e442d85fe9d693b677f37e2a0a4e1a06e14108547aef7ccf4f5",
+    "2131467464085262744": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
+    "2131473806346813510": "2b3ea1de2f50c5d96e1713a9bf6ac7d4d1cb92fd98f7cd7c95135333e2127564",
+    "2131474038921089027": "580a1f4d0009a2ec95f7554e3071ef77c1d15699382c9dba08c2c84fb80b4761",
+    "2131476812819837302": "15c1024bd9ab2149f85c4f6cf9561e428e004d651a3e9e31aaac257ad05fbb0d",
+    "2131491465356619941": "6b54faca9ce1482a6fdee160b17ee8b33e5467d44f57dbf4d5ee69ec7be4382d",
+    "2131491903376175315": "638159076019c3627be564cb5169ce7ab4401606823d77a04b925fb45cd3ac3a",
+    "2131492392696250471": "4df3f600c9e735290be062d6bd898b16fd73098d525f0467a33dfecbaf002fb8",
+    "2131494304573215049": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+    "2131497046062571568": "936e860b969278716fb62f1519ac710ea8e7848ad61dc86a816ca18910b0b1ce",
+    "2131497679494726013": "9c1ded173333e546ab242a553a2f7de0163d9e0cb7d9a5d48eeabb8395618dd9",
+    "2131498097675243777": "e08c30c59277d84efbb1579e43502260a7df4aee042447c3f1fb5cc65ff59c0a",
+    "2131545206873030812": "062453bfbec152b5931795df5fc93b9db17884180abd7d7fbe0817d4357d2b8e",
+    "2131549316649214340": "143b145be42c34c55522b9d6aab4589df65359dff6fbcb820e6ae9d26e8ee9c9",
+    "2131549443787001867": "f2a6b80e2f21d079a2ffca6f483830eff32cab8013fac0cddec11e8fda97081e",
+    "2131575519003165157": "aabe5f688fd1fc0dffcd9faec5cb6eaeb8774e6c00259b1fb70893934df9fc38",
+    "2131577990144569588": "556bf8d7cb623f5fd246dacdff32514001bc7ac14294ef4226c1c60fb3004ca3"
   },
   "latestObservedPost": {
-    "id": "2131157105940038072",
-    "canonicalId": "2131157105940038072",
-    "text": "What else should we improvel?",
-    "createdAt": "2026-12-10T22:40:23.000Z",
-    "url": "https://x.com/thsottiaux/status/2131157105940038072",
+    "id": "2131577990144569588",
+    "canonicalId": "2131577990144569588",
+    "text": "@keegabit !!",
+    "createdAt": "2026-12-12T02:32:50.000Z",
+    "url": "https://x.com/thsottiaux/status/2131577990144569588",
     "media": []
   },
   "eventParserVersion": 6,
   "previewNotificationKeys": [
     "preview:2115273064481218829",
-    "preview:2127647342405054646"
+    "preview:2127647342405054646",
+    "preview:2131494304573215049"
   ]
 }
