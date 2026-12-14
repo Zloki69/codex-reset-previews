@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T22:29:44.850Z",
+  "updatedAt": "2026-12-14T10:08:25.097Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T22:29:44.843Z",
-    "lastSuccessAt": "2026-12-13T22:29:44.843Z",
-    "lastRunStatus": "checked-8-posts"
+    "lastCheckedAt": "2026-12-14T10:08:25.092Z",
+    "lastSuccessAt": "2026-12-14T10:08:25.092Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2132239810144477510",
-    "text": "@bentlegen But did you win",
-    "url": "https://x.com/thsottiaux/status/2132239810144477510",
-    "postCreatedAt": "2026-12-13T22:22:40.000Z"
+    "id": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "postCreatedAt": "2026-12-14T07:51:57.000Z"
   },
   "latest": {
     "reset": {
