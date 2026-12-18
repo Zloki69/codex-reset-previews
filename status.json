@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:34:13.691Z",
+  "updatedAt": "2026-12-18T23:01:34.140Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T19:34:13.684Z",
-    "lastSuccessAt": "2026-12-18T19:34:13.684Z",
+    "lastCheckedAt": "2026-12-18T23:01:34.136Z",
+    "lastSuccessAt": "2026-12-18T23:01:34.136Z",
     "lastRunStatus": "checked-3-posts"
   },
   "latestObservedPost": {
-    "id": "2134009320413020164",
-    "text": "@ChatGPT Ask skydive to do this for you",
-    "url": "https://x.com/thsottiaux/status/2134009320413020164",
-    "postCreatedAt": "2026-12-18T19:34:04.000Z"
+    "id": "2134015428137558171",
+    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+    "url": "https://x.com/thsottiaux/status/2134015428137558171",
+    "postCreatedAt": "2026-12-18T19:58:20.000Z"
   },
   "latest": {
     "reset": {
