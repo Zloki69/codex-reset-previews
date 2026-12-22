@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2135116346262430156",
-  "lastCheckedAt": "2026-12-21T22:45:29.546Z",
-  "lastSuccessAt": "2026-12-21T22:45:29.546Z",
+  "sinceId": "2135188013458305415",
+  "lastCheckedAt": "2026-12-22T03:32:31.162Z",
+  "lastSuccessAt": "2026-12-22T03:32:31.162Z",
   "lastRunStatus": "checked-3-posts",
-  "postsScanned": 407,
+  "postsScanned": 410,
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -665,15 +665,26 @@
     "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8",
     "2135089029066699053": "ff2c3c45cfc16268eeb96fde87069b9ddf061f015ed58563fa6d00543f520378",
     "2135089206490013913": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
-    "2135116346262430156": "453f576a2d71ea6637b667023031e60da3d8c75ed35d234e4116d491467b35b0"
+    "2135116346262430156": "453f576a2d71ea6637b667023031e60da3d8c75ed35d234e4116d491467b35b0",
+    "2135185860178116978": "734f5e5167cb8f0ac5e50ae03c13dc0490df05d9a1f4be506893abe69b79c110",
+    "2135186553198805012": "512ae1e9f1138e00ed6a3b6f15493a1d47b4ed2609a0eaf21cf096bced0b1aef",
+    "2135188013458305415": "65526cf0c91a8dd346e30ed02955b8d4c1745a772e21d0c63fb02a9f796f3f58"
   },
   "latestObservedPost": {
-    "id": "2135116346262430156",
-    "canonicalId": "2135116346262430156",
-    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
-    "createdAt": "2026-12-21T20:53:00.000Z",
-    "url": "https://x.com/thsottiaux/status/2135116346262430156",
-    "media": []
+    "id": "2135188013458305415",
+    "canonicalId": "2135188013458305415",
+    "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+    "createdAt": "2026-12-22T01:37:46.000Z",
+    "url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "media": [
+      {
+        "mediaKey": "2135187964691177472",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaG2JCQbYAAlH9Q.jpg?name=orig",
+        "previewImageUrl": null,
+        "altText": null
+      }
+    ]
   },
   "eventParserVersion": 6,
   "previewNotificationKeys": [
