@@ -3,12 +3,46 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136217819234935272",
-  "lastCheckedAt": "2026-12-25T14:30:13.099Z",
-  "lastSuccessAt": "2026-12-25T14:30:13.099Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 434,
+  "sinceId": "2136547424890200433",
+  "lastCheckedAt": "2026-12-25T20:01:55.222Z",
+  "lastSuccessAt": "2026-12-25T20:01:55.222Z",
+  "lastRunStatus": "checked-3-posts",
+  "postsScanned": 437,
   "matches": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "canonicalId": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "createdAt": "2026-12-25T19:39:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "media": [],
+      "detectedAt": "2026-12-25T20:01:55.221Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "channels": [
+        "pushplus",
+        "github-actions"
+      ],
+      "notificationReceipts": {
+        "pushplus:3ddfbbab5f3e52515309eb81": {
+          "status": "accepted",
+          "id": "92c9c5c09f9b4e288be47b90ee1cef12"
+        }
+      },
+      "notifiedAt": "2026-12-25T20:01:56.400Z"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -692,14 +726,17 @@
     "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
     "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
     "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
-    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222"
+    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
+    "2136546208084885541": "3a2af0e551133a814aa9a5e09c0a39dc3d34d0d175c6e2007928e991512622aa",
+    "2136546872844271733": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
+    "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd"
   },
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "canonicalId": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "createdAt": "2026-12-24T21:49:51.000Z",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
+    "id": "2136547424890200433",
+    "canonicalId": "2136547424890200433",
+    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+    "createdAt": "2026-12-25T19:39:35.000Z",
+    "url": "https://x.com/thsottiaux/status/2136547424890200433",
     "media": []
   },
   "eventParserVersion": 6,
@@ -707,6 +744,7 @@
     "preview:2115273064481218829",
     "preview:2127647342405054646",
     "preview:2131494304573215049",
-    "preview:2134162240869916889"
+    "preview:2134162240869916889",
+    "preview:2136547424890200433"
   ]
 }
