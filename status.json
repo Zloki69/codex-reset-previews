@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:33:19.989Z",
+  "updatedAt": "2026-12-26T20:19:57.415Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T10:26:54.511Z",
-    "lastSuccessAt": "2026-12-26T10:26:54.511Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-26T20:19:57.407Z",
+    "lastSuccessAt": "2026-12-26T20:19:57.407Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2136714611739308541",
-    "text": "@zhoushuijie @kimmonismus Watch me",
-    "url": "https://x.com/thsottiaux/status/2136714611739308541",
-    "postCreatedAt": "2026-12-26T06:43:56.000Z"
+    "id": "2136896907243102428",
+    "text": "@Aly12138 My job is to find the needles in the haystack",
+    "url": "https://x.com/thsottiaux/status/2136896907243102428",
+    "postCreatedAt": "2026-12-26T18:48:18.000Z"
   },
   "latest": {
     "reset": {

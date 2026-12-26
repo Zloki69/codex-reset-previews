@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2136714611739308541",
-  "lastCheckedAt": "2026-12-26T10:26:54.511Z",
-  "lastSuccessAt": "2026-12-26T10:26:54.511Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 443,
+  "sinceId": "2136896907243102428",
+  "lastCheckedAt": "2026-12-26T20:19:57.407Z",
+  "lastSuccessAt": "2026-12-26T20:19:57.407Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 444,
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
@@ -768,14 +768,15 @@
     "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303",
     "2136700390423064813": "de9457751394cf10985a7b7cdeb0cd09fcb4bd08846afb04c080ce2f6a81a212",
     "2136700672422650068": "363e080507ee2abfd4c3f64a1c1321d4d8bcfa5b0abf0ada4120df05fc694cdb",
-    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee"
+    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee",
+    "2136896907243102428": "55067b63c474eb413402ce36e7d89a39015a99546e464b262dae3476adf03d64"
   },
   "latestObservedPost": {
-    "id": "2136714611739308541",
-    "canonicalId": "2136714611739308541",
-    "text": "@zhoushuijie @kimmonismus Watch me",
-    "createdAt": "2026-12-26T06:43:56.000Z",
-    "url": "https://x.com/thsottiaux/status/2136714611739308541",
+    "id": "2136896907243102428",
+    "canonicalId": "2136896907243102428",
+    "text": "@Aly12138 My job is to find the needles in the haystack",
+    "createdAt": "2026-12-26T18:48:18.000Z",
+    "url": "https://x.com/thsottiaux/status/2136896907243102428",
     "media": []
   },
   "eventParserVersion": 6,
