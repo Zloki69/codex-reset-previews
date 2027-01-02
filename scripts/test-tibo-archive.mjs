@@ -1,15 +1,24 @@
 import assert from 'node:assert/strict';
-import {collect,deliver} from './tibo-archive.mjs';
-const post={id:'2138805081932001443',text:'Hello',is_reply:true,published_at:'2027-01-01T01:02:00Z',first_seen_at:'2027-01-02T04:00:00Z'};
-const added=await collect(async url=>{
- const offset=Number(new URL(url).searchParams.get('offset'));
- return Response.json({available:true,handle:'thsottiaux',offset,items:offset?[post]:[post,{...post,id:'2138805081932001444',first_seen_at:post.published_at}],next_offset:offset?null:2,total:3});
-});
-assert.deepEqual(added,[post]);
-const state={sent:[]},sent=[];
-await assert.rejects(deliver(added,state,async()=>{throw Error('test')},()=>{},0));
-assert.equal(state.sent.length,0);
-for(const t of [1,400000,500000]) await deliver(added,state,msg=>sent.push(msg),()=>{},t);
+import {daily} from './tibo-archive.mjs';
+const now=Date.parse('2027-01-03T00:00:00Z');
+const state={sent:['old']},sent=[];
+const run=(time,pct=11,at=time,send=m=>sent.push(m))=>daily(state,send,()=>{},time,
+  async()=>Response.json({updated_at:new Date(at),probabilities:{rounded_24h:pct},
+    reset_outlook:{probabilities:{rounded_24h:46}}}));
+await run(now-1);
+assert.equal(sent.length,0);
+await assert.rejects(run(now,null));
+await assert.rejects(run(now,11,now-7*3600000));
+await assert.rejects(run(now,11,now,()=>{throw Error('failed')}));
+await run(now+1000);
+assert.equal(sent.length,0);
+await run(now+300000);
+await run(now+600000);
 assert.equal(sent.length,1);
-assert.match(sent[0].title,/新回复/);
-assert.match(sent[0].content,/09:02:00/);
+assert.match(sent[0].title,/11%/);
+assert.match(sent[0].content,/08:05/);
+await run(now+86400000,0);
+assert.match(sent[1].title,/：0%/);
+await run(now+2*86400000+7200000,null);
+assert.match(sent[2].title,/暂不可用/);
+assert.deepEqual(state.sent,['old']);
