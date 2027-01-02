@@ -1,10 +1,8 @@
-# Tibo 归档全量新增推送
+# Codex 每日全局重置概率
 
-当前 monitor.yml 通过 scripts/tibo-archive.mjs 读取 https://www.codexreset-news.com/tibo?lang=en 对应的公开 API，分页检查所有类别、原帖和回复。北京时间 2027-01-02 10:55:12 前已收录的历史条目不补发。按 first_seen_at 判断收录时间，缺失时以发布时间为准。已受理的 ID 存在 monitor-state 分支的 tibo-archive.json，失败退避重试。受理后若状态提交失败，可能重复发送。归档可能延迟或遗漏。沿用 PUSHPLUS_TOKEN 和可选的 PUSHPLUS_CALLBACK_URL。微信实收需另行核对。
+自北京时间 2027-01-03 起，monitor.yml 通过 scripts/tibo-archive.mjs 在每天 08:00 后首次成功运行时向 PushPlus 发送一次预测，停止推送 Tibo 帖子。GitHub Actions 可能延迟。来源为 https://codex-reset.com/api/forecast 顶层 probabilities.rounded_24h，未来 24 小时的全局重置概率，不含可领取次数，不代表个人额度。预测超过 6 小时或无效时重试，10:00 后仍不可用则当日只提示数据缺失。
 
-测试命令为 node scripts/test-tibo-archive.mjs。原重置仪表盘和其他通道保留，旧预告筛选不再控制 PushPlus。
-
----
+沿用 PUSHPLUS_TOKEN 和可选 PUSHPLUS_CALLBACK_URL。monitor-state 分支 tibo-archive.json 中 forecastDay 记录受理日期。受理不保证微信送达，状态提交失败可能重复推送。测试命令为 node scripts/test-tibo-archive.mjs。原仪表盘与其他通道独立运行。
 
 ## 以下是旧版预告模式说明，仅供参考
 
