@@ -1,3 +1,13 @@
+# Tibo 归档全量新增推送
+
+当前 monitor.yml 通过 scripts/tibo-archive.mjs 读取 https://www.codexreset-news.com/tibo?lang=en 对应的公开 API，分页检查所有类别、原帖和回复。北京时间 2027-01-02 10:55:12 前已收录的历史条目不补发。按 first_seen_at 判断收录时间，缺失时以发布时间为准。已受理的 ID 存在 monitor-state 分支的 tibo-archive.json，失败退避重试。受理后若状态提交失败，可能重复发送。归档可能延迟或遗漏。沿用 PUSHPLUS_TOKEN 和可选的 PUSHPLUS_CALLBACK_URL。微信实收需另行核对。
+
+测试命令为 node scripts/test-tibo-archive.mjs。原重置仪表盘和其他通道保留，旧预告筛选不再控制 PushPlus。
+
+---
+
+## 以下是旧版预告模式说明，仅供参考
+
 # Tibo 预告 → PushPlus 微信
 
 本地适配基于 [AllenXiao95/codex-reset-signal](https://github.com/AllenXiao95/codex-reset-signal)，保留上游和原作者的 MIT 许可。上游基线：`ed339d044d439de6920fb0f983416796edad2d08`。

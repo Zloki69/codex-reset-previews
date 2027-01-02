@@ -1,4 +1,4 @@
-name: Monitor X for reset
+name: Monitor Tibo archive and reset dashboard
 
 on:
   workflow_dispatch:
@@ -29,8 +29,6 @@ jobs:
       INCLUDE_MENTIONS: ${{ vars.INCLUDE_MENTIONS || 'false' }}
       NOTIFY_MODE: ${{ vars.NOTIFY_MODE || 'previews' }}
       NOTIFICATION_MAX_AGE_HOURS: ${{ vars.NOTIFICATION_MAX_AGE_HOURS || '24' }}
-      PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
-      PUSHPLUS_CALLBACK_URL: ${{ secrets.PUSHPLUS_CALLBACK_URL }}
       WEBHOOK_DEBUG: ${{ vars.WEBHOOK_DEBUG || 'false' }}
       STATE_PATH: runtime/state.json
       PUBLIC_STATUS_PATH: runtime/status.json
@@ -63,6 +61,13 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Push new Tibo archive entries to WeChat
+        id: archive
+        continue-on-error: true
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          PUSHPLUS_CALLBACK_URL: ${{ secrets.PUSHPLUS_CALLBACK_URL }}
+        run: node scripts/tibo-archive.mjs
       - run: npm ci
       - name: Run monitor
         id: monitor
@@ -75,15 +80,15 @@ jobs:
         run: node scripts/actions-summary.mjs
       - name: Persist runtime state even after notification failure
         id: persist
-        if: always() && steps.monitor.outcome != 'skipped'
+        if: always() && (steps.archive.outcome != 'skipped' || steps.monitor.outcome != 'skipped')
         working-directory: runtime
         run: |
-          if [ -z "$(git status --porcelain -- state.json status.json feed.xml)" ]; then
+          if [ -z "$(git status --porcelain -- state.json status.json feed.xml tibo-archive.json)" ]; then
             exit 0
           fi
           git config user.name "reset-signal[bot]"
           git config user.email "reset-signal[bot]@users.noreply.github.com"
-          git add state.json status.json feed.xml
+          git add state.json status.json feed.xml tibo-archive.json
           git commit -m "chore: update monitor runtime state"
           git pull --rebase origin monitor-state
           git push origin HEAD:monitor-state
@@ -96,4 +101,8 @@ jobs:
             runtime/state.json
             runtime/status.json
             runtime/feed.xml
+            runtime/tibo-archive.json
           retention-days: 7
+      - name: Report archive errors after checkpoint
+        if: always() && steps.archive.outcome == 'failure'
+        run: exit 1
