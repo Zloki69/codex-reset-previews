@@ -1,37 +1,41 @@
 import {readFile, writeFile, rename} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
-const source='https://www.codexreset-news.com/api/v1/tibo/history';
-const page='https://www.codexreset-news.com/tibo?lang=en';
+// Keep the existing workflow entry point and checkpoint path.
 const file='runtime/tibo-archive.json';
-// Use archive ingestion time, including posts collected after their publication date.
-const start=Date.parse('2027-01-02T02:55:12Z');
-export async function collect(get=fetch){
-  const posts=new Map();
-  let offset=0;
-  for(let n=0;n<100;n++){
-    const res=await get(source+'?limit=100&offset='+offset,{signal:AbortSignal.timeout(20000)});
-    if(!res.ok) throw Error('Archive HTTP '+res.status);
+const source='https://codex-reset.com/api/forecast';
+const beijing=ms=>new Date(ms+28800000).toISOString().slice(0,16).replace('T',' ');
+
+export async function daily(state,send,save,now=Date.now(),get=fetch){
+  const local=beijing(now);
+  const day=local.slice(0,10);
+  if(day<'2027-01-03'||local.slice(11)<'08:00'||state.forecastDay===day||state.forecastRetryAt>now) return;
+  let message;
+  try {
+    const res=await get(source,{signal:AbortSignal.timeout(15000),redirect:'error'});
+    if(!res.ok) throw Error('Forecast HTTP '+res.status);
     const data=await res.json();
-    if(data.handle!=='thsottiaux'||!data.available||data.offset!==offset||!data.items?.length) throw Error('Invalid archive page');
-    for(const p of data.items){
-      if(!/^\d{15,22}$/.test(p.id)||typeof p.text!=='string'||!Number.isFinite(Date.parse(p.published_at))) throw Error('Invalid Tibo post');
-      if(Date.parse(p.first_seen_at||p.published_at)>start) posts.set(p.id,p);
-    }
-    if(data.next_offset==null){
-      if(offset+data.items.length<data.total) throw Error('Short archive response');
-      return [...posts.values()].sort((a,b)=>Date.parse(a.published_at)-Date.parse(b.published_at));
-    }
-    if(!(data.next_offset>offset)) throw Error('Invalid archive pagination');
-    offset=data.next_offset;
+    // reset_outlook includes banked credits. Only use the global forecast.
+    const pct=data.probabilities?.rounded_24h;
+    const at=Date.parse(data.updated_at);
+    if(!Number.isFinite(pct)||pct<0||pct>100||!Number.isFinite(at)||at>now+60000||now-at>21600000)
+      throw Error('Invalid or stale global forecast');
+    message={title:'Codex 未来 24 小时全局重置概率：'+pct+'%',
+      content:beijing(at)+' 北京时间更新\n第三方预测，不代表个人额度。\n'+source};
+  } catch(err) {
+    if(local.slice(11)<'10:00') throw err;
+    message={title:'Codex 全局重置概率暂不可用',content:day+' 北京时间，未获得有效预测。\n'+source};
   }
-  throw Error('Archive pagination limit reached');
-}
-export function format(p){
-  const date=new Date(Date.parse(p.published_at)+28800000).toISOString().slice(0,19).replace('T',' ');
-  const zh=p.translations?.['zh-CN'];
-  const title='Tibo · '+(p.is_reply?'新回复':'新帖')+' · '+date.slice(5,16);
-  const content=[date+' 北京时间',zh&&zh!==p.text?'归档译文：'+zh:'',p.text,'https://x.com/thsottiaux/status/'+p.id,page,'Data: codex-reset.com'].filter(Boolean).join('\n\n');
-  return {title,content};
+  try {await send(message);}
+  catch(err){
+    state.forecastFailures=(state.forecastFailures||0)+1;
+    state.forecastRetryAt=now+Math.min(21600000,300000*2**Math.min(state.forecastFailures-1,7));
+    await save(state);
+    throw err;
+  }
+  state.forecastDay=day;
+  state.forecastRetryAt=state.forecastFailures=0;
+  await save(state);
+  console.log('Daily forecast accepted by PushPlus',day);
 }
 async function push(msg){
   const token=process.env.PUSHPLUS_TOKEN?.trim();
@@ -44,31 +48,10 @@ async function push(msg){
   const receipt=Array.isArray(data)?data.find(x=>x?.channel==='wechat'&&x.code===200)?.shortCode:typeof data==='string'?data:data?.shortCode;
   if(code!==200||(data?.code!=null&&data.code!==200)||typeof receipt!=='string'||!receipt.trim()) throw Error('PushPlus did not accept message. Code '+Number(code));
 }
-export async function deliver(posts,state,send,save,now=Date.now()){
-  const done=new Set(state.sent);
-  for(const p of posts){
-    if(done.has(p.id)) continue;
-    if(state.retryAt>now) break;
-    try {await send(format(p));}
-    catch(err){
-      state.failures=(state.failures||0)+1;
-      state.retryAt=now+Math.min(21600000,300000*2**Math.min(state.failures-1,7));
-      await save(state);
-      throw err;
-    }
-    done.add(p.id);
-    state.sent.push(p.id);
-    state.retryAt=state.failures=0;
-    await save(state);
-    console.log('Accepted by PushPlus',p.id);
-  }
-}
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
   let state;
   try {state=JSON.parse(await readFile(file,'utf8'));}
   catch(e){if(e.code!=='ENOENT')throw e;state={sent:[]};}
   const save=async s=>{await writeFile(file+'.tmp',JSON.stringify(s)+'\n');await rename(file+'.tmp',file);};
-  const posts=await collect();
-  await deliver(posts,state,push,save);
-  await save(state);
+  await daily(state,push,save);
 }
